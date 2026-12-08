@@ -1,1 +1,269 @@
-/* место для вашего кода */
+.header,
+.footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  padding-inline: 50px;
+  font-size: 18px;
+}
+
+.header {
+  align-items: center;
+  padding-block: 92px 96px;
+}
+
+.header__links-list {
+  display: flex;
+  gap: 34px;
+  list-style: circle;
+}
+
+.header__links-list-item_active,
+.lots__card-list,
+.footer__menu-list,
+.footer__social-list {
+  list-style: none;
+}
+
+.menu-link_active {
+  text-decoration: none;
+}
+
+.header__logo {
+  display: block;
+  width: 136px;
+}
+
+.header__logo img,
+.footer__social-link img {
+  display: block;
+}
+
+.address {
+  max-width: 236px;
+  font-style: normal;
+  line-height: 1.35;
+}
+
+.address a {
+  display: block;
+  width: fit-content;
+}
+
+.header__address,
+.footer__social-list {
+  justify-self: end;
+}
+
+.cover,
+.card {
+  position: relative;
+  isolation: isolate;
+  color: #fff;
+  background-color: #222;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 106px;
+  min-height: 760px;
+  padding: 165px 50px 50px;
+  background-image: url(../images/cover.jpg);
+}
+
+.cover__title {
+  display: grid;
+  gap: 21px;
+  font-size: 100px;
+  line-height: 1.15;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.aligned-text {
+  display: block;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.no-letter-spacing {
+  letter-spacing: 0;
+}
+
+.cover__description {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  font-size: 22px;
+  line-height: 1.27;
+  text-transform: uppercase;
+}
+
+.cover__description-text {
+  word-spacing: 0.86em;
+}
+
+.bet-button {
+  flex-shrink: 0;
+  border: 1px solid currentColor;
+  padding: 11px 31px;
+  color: inherit;
+  text-transform: inherit;
+  background-color: transparent;
+}
+
+.lots,
+.about {
+  margin-inline: 24px;
+}
+
+.lots {
+  margin-top: 180px;
+}
+
+.lots__heading,
+.about__title {
+  font-size: 40px;
+  line-height: 1.18;
+  text-transform: uppercase;
+}
+
+.lots__heading {
+  margin: 0 0 27px 40px;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.lots__card-list-item {
+  display: flex;
+  flex: 0 0 334px;
+}
+
+.card-link {
+  display: flex;
+  width: 100%;
+  text-decoration: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-height: 596px;
+  padding: 48px 40px;
+}
+
+.card_type_film {
+  background-image: url(../images/card-lot-01.jpg);
+}
+
+.card_type_book {
+  background-image: url(../images/card-lot-02.jpg);
+}
+
+.card_type_picture {
+  background-image: url(../images/card-lot-03.jpg);
+}
+
+.card__title {
+  font-size: 22px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+.card__text,
+.lots__look-more-link,
+.about__text {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin: 30px 0 0 40px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 334px 1fr;
+  gap: 25px;
+  margin-top: 120px;
+  padding-top: 35px;
+}
+
+.about__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.about__logo-image {
+  width: 148px;
+}
+
+.about__column {
+  padding-top: 100px;
+}
+
+.about__title {
+  margin-bottom: 100px;
+}
+
+.about__text {
+  display: grid;
+  gap: 24px;
+}
+
+.footer {
+  margin-top: 180px;
+  padding-bottom: 82px;
+}
+
+.footer__menu {
+  text-align: center;
+}
+
+.footer__social-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+
+.footer__social-link {
+  display: block;
+  width: 48px;
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
